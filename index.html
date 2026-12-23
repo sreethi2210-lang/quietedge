@@ -200,6 +200,51 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;
  .steps .visual{top:86px;aspect-ratio:4/3}.step{min-height:60vh}
  summary{font-size:26px}h2{font-size:36px}
 }
+/* phones */
+.step .mimg{display:none}
+.bar .btn,.bar .t strong{white-space:nowrap}
+.film video{max-width:max(calc((100vh - 240px) * 16 / 9), min(100%, 560px))}
+@media (max-width:700px){
+ header{background:#fff;backdrop-filter:none}
+ .nav{height:64px}
+ .hero{height:calc(100vh - 64px);height:calc(100svh - 64px);min-height:500px}
+ .hero h1{font-size:24vw}
+ .hero p{font-size:18px;margin:16px 0 24px}
+ .hero .ctas{flex-wrap:nowrap;gap:10px}
+ .hero .ctas a{height:52px;padding:0 20px;font-size:16px;white-space:nowrap}
+ .pdp{gap:28px;padding-top:20px!important;padding-bottom:48px}
+ .tile.wide{aspect-ratio:3/2}
+ .lede{font-size:18px}
+ .sizes{display:grid;grid-template-columns:repeat(4,1fr)}
+ .size{min-width:0}
+ .marq{padding:14px 0}.marq div{font-size:24px;gap:32px}
+ .film{padding:56px 20px 24px!important}
+ .film video{border-radius:10px}
+ .acc{padding-top:24px}
+ details{padding:20px 0}summary{font-size:22px}details .body{font-size:16px}
+ .spec{gap:22px}.spec figure,.spec figure div{width:112px}.spec figure div{height:112px}
+ .spec figcaption{font-size:15px;line-height:1.25}.spec span{font-size:13px;line-height:1.6;padding-top:4px}
+ .story-hero{height:130vh;margin-top:56px}
+ .story-hero .stick{height:100vh;height:100svh}
+ .story-hero h2{font-size:15vw}.story-hero p{font-size:18px;margin-top:20px}
+ .story-hero .shade{background:rgba(0,0,0,.5)}
+ .steps{display:block;padding-top:24px;padding-bottom:48px}
+ .steps .visual{display:none}
+ .step{min-height:0;opacity:1;gap:12px;margin-bottom:48px}
+ .step .mimg{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+ .step .n{font-size:64px;color:var(--brand);margin-top:6px}
+ .step h3{font-size:30px}.step p{font-size:17px}
+ .quote{min-height:75vh}.quote .line{font-size:34px}
+ .quote .wrap{padding-bottom:32px}
+ .gift .wrap{gap:32px;padding-top:56px;padding-bottom:56px}
+ .pair b{font-size:15px}
+ footer .wrap{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
+ .bar{padding-bottom:env(safe-area-inset-bottom)}
+ .bar .wrap{height:68px}
+ .bar .t small{display:none}
+ .bar .t strong{font-size:18px}
+ .bar .btn{height:46px;padding:0 24px;font-size:16px;flex:none}
+}
 @media (prefers-reduced-motion:reduce){
  *,*::before,*::after{animation:none!important;transition:none!important}
  .rv{opacity:1;transform:none}html{scroll-behavior:auto}
@@ -342,15 +387,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;
     <span class="tag mono" id="stepTag">01 · Forefoot</span>
   </div>
   <div>
-    <div class="step on" data-i="0" data-tag="01 · Forefoot">
+    <div class="step on" data-i="0" data-tag="01 · Forefoot"><img class="mimg" src="img/k14.jpg" alt="Old Army panelling on the forefoot" loading="lazy">
       <div class="n">01</div><h3>The Old Army Panelling</h3>
       <p>On the forefoot, where the original had it. The panel lines are carried over from the old shape.</p>
     </div>
-    <div class="step" data-i="1" data-tag="02 · Midfoot and forefoot">
+    <div class="step" data-i="1" data-tag="02 · Midfoot and forefoot"><img class="mimg" src="img/k10.jpg" alt="Suede overlays" loading="lazy">
       <div class="n">02</div><h3>The suede overlays</h3>
       <p>Suede over the midfoot and forefoot, on a premium finished upper.</p>
     </div>
-    <div class="step" data-i="2" data-tag="03 · Toebox">
+    <div class="step" data-i="2" data-tag="03 · Toebox"><img class="mimg" src="img/k30.jpg" alt="Side profile showing the toebox" loading="lazy">
       <div class="n">03</div><h3>The wider toebox</h3>
       <p>Room across the front of the foot. Details pulled forward, not redesigned.</p>
     </div>
