@@ -171,6 +171,16 @@ details .body p{margin:0 0 14px}
 
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center;padding-top:36px;padding-bottom:110px;font-size:14px;color:var(--muted)}
 
+
+/* film process teaser */
+.making .wrap{padding-top:96px;padding-bottom:96px}
+.making .row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.making p{margin:12px 0 0;font-size:18px;line-height:1.5;color:#444}
+.making .strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.making .strip img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+.making .btn{height:56px;padding:0 30px;font-size:18px;white-space:nowrap}
+@media (max-width:700px){.making .wrap{padding-top:56px;padding-bottom:56px}.making .strip{grid-template-columns:1fr 1fr}.making p{font-size:16px}}
+
 /* sticky bag bar */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--line);transform:translateY(110%);transition:transform .4s}
 .bar.show{transform:none}
@@ -272,7 +282,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;
   <div class="wrap">
     <div class="kicker"><span class="badge mono"><i></i>New drop</span><span class="mono">Men's / Women's Lifestyle</span></div>
     <h1><span>Quiet</span> <span>Edge</span></h1>
-    <p>The shoe cricket wore in the 70s and 80s, carried into today.</p>
+    <p>The shoe cricketers wore in the 70s and 80s, carried into today.</p>
     <div class="ctas"><a class="btn brand" href="#buy">Shop the pair</a><a class="btn ghost" href="#film">Watch the film</a></div>
   </div>
   <div class="cue mono" aria-hidden="true">Scroll<i></i></div>
@@ -423,6 +433,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;
         <a class="pair" href="#buy" data-c="black"><div class="im"><img src="img/k67.jpg" alt=""></div><b>Gift the black pair</b><span>For him →</span></a>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- FILM PROCESS -->
+<section class="making" id="making">
+  <div class="wrap">
+    <div class="row rv"><div><h2>Behind the film</h2><p>The story, the storyboard and the campaign posters.</p></div><a class="btn brand" href="film.html">See the full campaign</a></div>
+    <div class="strip rv d1"><img src="img/sb01.jpg" alt="" loading="lazy"><img src="img/sb05.jpg" alt="" loading="lazy"><img src="img/sb10.jpg" alt="" loading="lazy"><img src="img/sb15.jpg" alt="" loading="lazy"></div>
   </div>
 </section>
 </main>
