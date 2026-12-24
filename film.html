@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiet Edge · The film</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#75FBFE;--ink:#111;--muted:#6B6B6B;--line:#D9D9D9}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font-family:Outfit,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%}
+.wrap{max-width:1440px;margin:0 auto;padding:0 40px}
+.mono{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{height:72px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+header a{color:inherit;text-decoration:none;font-size:17px}
+header .logo{display:flex;flex-direction:column;align-items:center;font-weight:500;font-size:18px;line-height:1}
+header .r{justify-self:end}
+h1{margin:0;font-size:clamp(48px,9.4vw,144px);font-weight:700;letter-spacing:-.045em;line-height:1}
+h2{margin:0;font-size:clamp(34px,4vw,54px);font-weight:700;letter-spacing:-.025em;line-height:1.02}
+.u{display:inline-block;background:linear-gradient(var(--brand),var(--brand)) 0 88%/100% .2em no-repeat}
+.intro{padding-top:112px;padding-bottom:40px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.intro p{margin:30px 0 34px;font-size:23px;line-height:1.5;color:#333}
+.btn{display:inline-flex;align-items:center;height:54px;padding:0 30px;border-radius:999px;background:var(--brand);color:#111;font-size:18px;font-weight:600;text-decoration:none}
+.btn:hover{box-shadow:0 10px 24px rgba(0,0,0,.12)}
+.sec{padding-top:88px;scroll-margin-top:20px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 16px}
+figure{margin:0}
+.board img{aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#eee}
+.board figcaption{display:grid;grid-template-columns:auto 1fr auto;gap:10px;margin-top:10px;font-size:15px;line-height:1.35}
+.board figcaption b{font-weight:500}
+.board span,.board i{font-family:'JetBrains Mono',monospace;font-size:13px;font-style:normal;color:var(--muted);line-height:20px}
+.posters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.posters img{aspect-ratio:4/5;object-fit:cover;border-radius:8px;background:#eee}
+footer{margin-top:96px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-top:32px;padding-bottom:40px;font-size:14px;color:var(--muted)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (max-width:900px){.board{grid-template-columns:1fr 1fr}}
+@media (max-width:700px){
+ .wrap{padding:0 20px}header .wrap{height:64px}header a{font-size:15px}
+ .intro{padding-top:56px;padding-bottom:8px}.intro p{font-size:18px;margin:22px 0 26px}.intro p br{display:none}h1{font-size:13.4vw}.u{white-space:nowrap}
+ .sec{padding-top:64px}.board{gap:22px 12px}
+ .board figcaption{grid-template-columns:auto 1fr;gap:8px;font-size:14px}.board i{display:none}
+ .posters{grid-template-columns:1fr}
+ footer{margin-top:64px}
+}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+<noscript><style>.rv{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<header><div class="wrap">
+  <a href="index.html">← Quiet Edge</a>
+  <a class="logo" href="index.html" aria-label="one8, back to Quiet Edge"><svg width="18" height="33" viewBox="0 0 22 40" aria-hidden="true"><g fill="none" stroke="#111" stroke-width="2.6"><circle cx="11" cy="12" r="6"/><circle cx="11" cy="25" r="9"/><path d="M11 1V39"/></g></svg>one8</a>
+  <a class="r" href="#posters">Posters</a>
+</div></header>
+<main>
+<section class="wrap intro">
+  <h1>Gift them<br><span class="u">their everyday.</span></h1>
+  <p>An easy classic that goes with everything, in black or white. <br>For him, for her, or a pair each.</p>
+  <a class="btn" href="index.html#film">Watch the film</a>
+</section>
+<section class="wrap sec" id="storyboard">
+  <div class="head"><h2>Storyboard</h2><div class="mono">16 frames, in film order</div></div>
+  <div class="board">
+<figure class="rv"><img src="img/h02.jpg" alt="The run-up" loading="lazy"><figcaption><span>01</span><b>The run-up</b></figcaption></figure>
+<figure class="rv"><img src="img/h06.jpg" alt="White for her, black for him" loading="lazy"><figcaption><span>02</span><b>White for her, black for him</b></figcaption></figure>
+<figure class="rv"><img src="img/h07.jpg" alt="She laces up" loading="lazy"><figcaption><span>03</span><b>She laces up</b></figcaption></figure>
+<figure class="rv"><img src="img/h08.jpg" alt="He laces up" loading="lazy"><figcaption><span>04</span><b>He laces up</b></figcaption></figure>
+<figure class="rv"><img src="img/h12.jpg" alt="Quiet Edge" loading="lazy"><figcaption><span>05</span><b>Quiet Edge</b></figcaption></figure>
+<figure class="rv"><img src="img/h13.jpg" alt="Detail 01: Old Army side panel" loading="lazy"><figcaption><span>06</span><b>Detail 01: Old Army side panel</b></figcaption></figure>
+<figure class="rv"><img src="img/h14.jpg" alt="Detail 02: Suede toe cap" loading="lazy"><figcaption><span>07</span><b>Detail 02: Suede toe cap</b></figcaption></figure>
+<figure class="rv"><img src="img/h15.jpg" alt="Detail 03: Perforated side panel" loading="lazy"><figcaption><span>08</span><b>Detail 03: Perforated side panel</b></figcaption></figure>
+<figure class="rv"><img src="img/h16.jpg" alt="Detail 04: Tonal stitching" loading="lazy"><figcaption><span>09</span><b>Detail 04: Tonal stitching</b></figcaption></figure>
+<figure class="rv"><img src="img/h17.jpg" alt="Detail 05: Metal one8 mark" loading="lazy"><figcaption><span>10</span><b>Detail 05: Metal one8 mark</b></figcaption></figure>
+<figure class="rv"><img src="img/h18.jpg" alt="Detail 06: Heel tab" loading="lazy"><figcaption><span>11</span><b>Detail 06: Heel tab</b></figcaption></figure>
+<figure class="rv"><img src="img/h19.jpg" alt="Detail 07: Padded collar" loading="lazy"><figcaption><span>12</span><b>Detail 07: Padded collar</b></figcaption></figure>
+<figure class="rv"><img src="img/h20.jpg" alt="Detail 08: Gum cupsole" loading="lazy"><figcaption><span>13</span><b>Detail 08: Gum cupsole</b></figcaption></figure>
+<figure class="rv"><img src="img/h22.jpg" alt="His day" loading="lazy"><figcaption><span>14</span><b>His day</b></figcaption></figure>
+<figure class="rv"><img src="img/h25.jpg" alt="Her day" loading="lazy"><figcaption><span>15</span><b>Her day</b></figcaption></figure>
+<figure class="rv"><img src="img/h27.jpg" alt="Back to the roller" loading="lazy"><figcaption><span>16</span><b>Back to the roller</b></figcaption></figure>
+  </div>
+</section>
+<section class="wrap sec" id="posters">
+  <div class="head"><h2>Campaign posters</h2></div>
+  <div class="posters">
+    <figure class="rv"><img src="img/poster2.jpg" alt="Poster: Quiet Edge. The two seen from behind, watching a cricket match." loading="lazy"></figure>
+    <figure class="rv"><img src="img/poster3.jpg" alt="Poster: Gift. Wear. Together. The two laughing together, and their feet in the white and black pairs." loading="lazy"></figure>
+    <figure class="rv"><img src="img/poster4.jpg" alt="Poster: Experience the Quiet Edge. The metal one8 mark on black suede." loading="lazy"></figure>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Concept campaign by Sreethi Bharathi. Film and poster images are AI-generated.</span><a class="btn" href="index.html">Back to Quiet Edge</a></div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+</script>
+</body>
+</html>
